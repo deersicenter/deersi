@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>福州德耳斯环境科技有限公司 | 科技守护健康环境</title>
+<meta name="description" content="德耳斯 Deersi — 近二十年室内环保积淀，室内空气检测治理与生活饮用水检测，全自营标准化施工，CMA/CNAS 权威检测报告。">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+/* ===== 基础与变量 ===== */
+:root{
+  --ink:#0C1F19;
+  --forest:#0E3529;
+  --forest-2:#124635;
+  --green:#17795B;
+  --green-2:#2C9C77;
+  --mint:#EAF4EE;
+  --mint-2:#F3F8F4;
+  --paper:#FBFCFA;
+  --line:rgba(12,31,25,.10);
+  --gold:#B9925C;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  --serif:"Noto Serif SC","Songti SC",Georgia,serif;
+  --max:1220px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 28px}
+
+/* ===== 导航 ===== */
+.nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(251,252,250,.86);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+  transition:box-shadow .3s ease;
+}
+.nav.scrolled{box-shadow:0 8px 30px -22px rgba(12,31,25,.5)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px;max-width:var(--max);margin:0 auto;padding:0 28px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{
+  width:42px;height:42px;border-radius:11px;flex:none;overflow:hidden;
+  background:#FDE101;
+  box-shadow:0 8px 18px -12px rgba(12,31,25,.55),0 0 0 1px rgba(12,31,25,.06);
+}
+.brand-mark img{width:100%;height:100%;object-fit:cover}
+.brand-txt strong{display:block;font-size:16px;letter-spacing:.06em;font-weight:700;line-height:1.3}
+.brand-txt span{display:block;font-size:10.5px;letter-spacing:.28em;color:#6C837A;line-height:1.4}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{
+  font-size:13.5px;color:#3D554C;position:relative;padding:4px 0;
+  letter-spacing:.04em;transition:color .25s;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:1.5px;
+  background:var(--green);transition:width .3s ease;
+}
+.nav-links a:hover,.nav-links a.active{color:var(--green)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.nav-tel{
+  display:flex;align-items:center;gap:7px;font-size:13px;font-weight:500;
+  color:var(--forest);padding:9px 16px;border:1px solid rgba(23,121,91,.28);
+  border-radius:999px;transition:.3s;
+}
+.nav-tel:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.nav-toggle{display:none;width:40px;height:40px;align-items:center;justify-content:center}
+.nav-toggle span{display:block;width:20px;height:1.5px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:1.5px;background:var(--ink);transition:.3s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* ===== 封面 ===== */
+.hero{
+  position:relative;min-height:min(92vh,880px);
+  display:flex;align-items:flex-end;
+  background:var(--forest);overflow:hidden;
+  isolation:isolate;
+}
+.hero-bg{
+  position:absolute;inset:0;z-index:-2;
+  background-image:url("https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TRZwbfNJ1ou5oaxP2nocPsKRnpR");
+  background-size:cover;background-position:58% 45%;
+  transform:scale(1.02);
+  animation:heroZoom 18s ease-out forwards;
+}
+@keyframes heroZoom{from{transform:scale(1.08)}to{transform:scale(1.0)}}
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    linear-gradient(180deg,rgba(8,26,21,.62) 0%,rgba(8,26,21,.34) 35%,rgba(8,26,21,.86) 100%),
+    linear-gradient(100deg,rgba(6,30,24,.86) 0%,rgba(6,30,24,.12) 62%);
+}
+.hero-inner{width:100%;max-width:var(--max);margin:0 auto;padding:0 28px 0;color:#fff}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:12px;letter-spacing:.22em;color:#CFE7DA;
+  border:1px solid rgba(207,231,218,.35);border-radius:999px;
+  padding:7px 18px;margin-bottom:28px;
+}
+.hero-tag i{width:5px;height:5px;border-radius:50%;background:#7FD3AC;display:block}
+.hero h1{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(40px,6.2vw,86px);line-height:1.12;letter-spacing:.04em;
+  margin-bottom:24px;text-shadow:0 4px 40px rgba(0,0,0,.35);
+}
+.hero h1 em{font-style:normal;color:#9EE3C3}
+.hero-sub{
+  font-size:clamp(14px,1.5vw,17px);color:rgba(255,255,255,.82);
+  letter-spacing:.08em;max-width:660px;line-height:2;margin-bottom:38px;
+}
+.hero-sub b{color:#fff;font-weight:500}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:64px}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:14px 30px;border-radius:999px;font-size:14px;letter-spacing:.06em;
+  transition:.3s ease;
+}
+.btn-primary{background:#fff;color:var(--forest);font-weight:500}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px -14px rgba(255,255,255,.6)}
+.btn-ghost{border:1px solid rgba(255,255,255,.42);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.btn span.arrow{transition:transform .3s}
+.btn:hover span.arrow{transform:translateX(4px)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-top:1px solid rgba(255,255,255,.18);
+  padding:26px 0 34px;
+}
+.hero-stats div{padding-right:12px}
+.hero-stats strong{
+  display:block;font-family:var(--serif);font-size:clamp(22px,2.6vw,34px);
+  font-weight:600;color:#fff;line-height:1.2;margin-bottom:4px;
+}
+.hero-stats strong small{font-size:.55em;margin-left:2px;font-family:var(--sans)}
+.hero-stats span{font-size:12px;color:rgba(255,255,255,.62);letter-spacing:.1em}
+.scroll-hint{
+  position:absolute;right:32px;bottom:22px;
+  font-size:10px;letter-spacing:.3em;color:rgba(255,255,255,.4);
+  display:flex;flex-direction:column;align-items:center;gap:6px;
+}
+.scroll-hint::after{content:"";width:1px;height:24px;background:linear-gradient(rgba(255,255,255,.5),transparent);animation:hint 2s infinite}
+@keyframes hint{0%,100%{opacity:.3;transform:scaleY(.6)}50%{opacity:1;transform:scaleY(1)}}
+
+/* ===== 通用区块 ===== */
+.section{padding:clamp(64px,8vw,120px) 0}
+.section--alt{background:var(--mint-2)}
+.section--dark{background:var(--forest);color:#EAF1EC}
+.eyebrow{
+  display:flex;align-items:center;gap:12px;
+  font-size:12px;letter-spacing:.24em;color:var(--green);margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:currentColor;opacity:.6}
+.section--dark .eyebrow{color:#8FD6B6}
+.h2{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(28px,3.6vw,44px);line-height:1.3;letter-spacing:.02em;
+  margin-bottom:18px;
+}
+.lead{font-size:15.5px;line-height:2;color:#5A6E66;max-width:760px}
+.section--dark .lead{color:rgba(234,241,236,.72)}
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:clamp(36px,5vw,60px);flex-wrap:wrap}
+
+/* 滚动出现 */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== 关于 ===== */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
+.about-copy p{font-size:15px;line-height:2.05;color:#4E6259;margin-bottom:18px}
+.about-copy p b{color:var(--forest);font-weight:500}
+.about-copy .quote{
+  margin-top:30px;padding:22px 0 0;border-top:1px solid var(--line);
+  font-family:var(--serif);font-size:16px;color:var(--forest);line-height:1.9;
+}
+.about-facts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.fact{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.fact span{font-size:11px;letter-spacing:.18em;color:#8A9C94;display:block;margin-bottom:8px}
+.fact strong{font-family:var(--serif);font-size:19px;font-weight:600;color:var(--forest);line-height:1.5;display:block}
+.fact em{display:block;font-style:normal;font-size:12.5px;color:#7C8F86;margin-top:6px;line-height:1.7}
+.about-media{position:relative}
+.about-media img{border-radius:18px;width:100%;height:clamp(360px,46vw,540px);object-fit:cover}
+.about-media .tagpill{
+  position:absolute;left:20px;bottom:20px;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+  border-radius:12px;padding:12px 18px;font-size:12.5px;color:var(--forest);
+  letter-spacing:.05em;box-shadow:0 16px 40px -24px rgba(0,0,0,.6);
+  display:flex;align-items:center;gap:10px;
+}
+.about-media .tagpill i{width:6px;height:6px;border-radius:50%;background:var(--green-2);display:block;flex:none}
+
+/* ===== 核心业务 ===== */
+.biz-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.biz-card{
+  background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;
+  transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s;
+}
+.biz-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -40px rgba(12,31,25,.5)}
+.biz-card figure{position:relative;height:clamp(200px,23vw,272px);overflow:hidden}
+.biz-card figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.biz-card:hover figure img{transform:scale(1.06)}
+.biz-card figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(8,30,24,.55))}
+.biz-card figure figcaption{
+  position:absolute;left:24px;bottom:20px;z-index:2;color:#fff;
+  font-family:var(--serif);font-size:20px;letter-spacing:.04em;
+}
+.biz-body{padding:26px 28px 30px}
+.biz-body p{font-size:14px;line-height:2;color:#5A6E66;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  font-size:11.5px;letter-spacing:.04em;color:var(--green);
+  background:var(--mint);border-radius:999px;padding:5px 12px;
+}
+.biz-note{
+  margin-top:24px;padding:20px 26px;border-radius:14px;
+  background:linear-gradient(90deg,var(--mint),#F7FBF8);
+  border-left:2px solid var(--green-2);
+  font-size:13.5px;color:#41574E;letter-spacing:.03em;line-height:1.9;
+}
+
+/* ===== 六步流程 ===== */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.step{
+  background:var(--paper);padding:30px 28px 34px;position:relative;
+  transition:background .4s ease;
+}
+.step:hover{background:#fff}
+.step .num{
+  font-family:var(--serif);font-size:13px;letter-spacing:.1em;
+  color:var(--green-2);font-weight:600;display:flex;align-items:center;gap:10px;margin-bottom:16px;
+}
+.step .num::after{content:"";flex:1;height:1px;background:var(--line);max-width:60px}
+.step h3{font-size:17px;font-weight:700;letter-spacing:.04em;margin-bottom:12px;color:var(--forest)}
+.step p{font-size:13.2px;line-height:1.95;color:#66786F}
+
+/* ===== 九道工序 ===== */
+.craft-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:clamp(30px,4.5vw,64px);align-items:start}
+.craft-media{position:sticky;top:100px}
+.craft-media a{display:block;position:relative;border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(0,0,0,.9);background:#fff}
+.craft-media img{width:100%;height:auto;display:block;border-radius:14px}
+.craft-media a::after{
+  content:"点击查看大图";position:absolute;right:12px;bottom:12px;
+  font-size:11px;letter-spacing:.08em;color:#fff;padding:5px 12px;border-radius:999px;
+  background:rgba(12,31,25,.62);backdrop-filter:blur(4px);opacity:0;transition:opacity .3s;
+}
+.craft-media a:hover::after{opacity:1}
+.craft-media .cap{
+  margin-top:16px;font-size:12px;color:rgba(234,241,236,.5);letter-spacing:.08em;line-height:1.8;
+}
+.craft-list{display:flex;flex-direction:column}
+.craft-item{
+  display:grid;grid-template-columns:52px 1fr;gap:18px;
+  padding:20px 0;border-bottom:1px solid rgba(255,255,255,.10);
+}
+.craft-item:first-child{border-top:1px solid rgba(255,255,255,.10)}
+.craft-item .idx{
+  font-family:var(--serif);font-size:13px;color:#7FD3AC;letter-spacing:.05em;padding-top:3px;
+}
+.craft-item h4{font-size:15.5px;font-weight:600;letter-spacing:.06em;margin-bottom:6px;color:#fff}
+.craft-item p{font-size:13px;line-height:1.9;color:rgba(234,241,236,.62)}
+.craft-note{
+  margin-top:28px;font-size:13px;line-height:1.95;color:rgba(234,241,236,.66);
+  padding:20px 24px;border-radius:12px;background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.08);
+}
+
+/* ===== 认证数据 ===== */
+.stat-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-bottom:44px}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 22px 24px;
+  position:relative;overflow:hidden;
+}
+.stat::before{
+  content:"";position:absolute;left:22px;top:0;width:32px;height:2px;background:var(--green-2);
+}
+.stat .val{
+  font-family:var(--serif);font-size:clamp(26px,3vw,38px);font-weight:600;
+  color:var(--forest);line-height:1.2;letter-spacing:-.01em;
+}
+.stat .val small{font-size:.42em;font-family:var(--sans);font-weight:500;margin-left:0;letter-spacing:0;vertical-align:.12em}
+.stat .lb{font-size:13px;font-weight:500;color:#3E554C;margin-top:10px;letter-spacing:.03em}
+.stat .std{font-size:11.5px;color:#96A79F;margin-top:6px;letter-spacing:.02em}
+.safe-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.safe{
+  padding:24px 24px 26px;border-radius:16px;background:var(--mint);
+  border:1px solid rgba(23,121,91,.10);
+}
+.safe h4{font-size:14.5px;font-weight:600;color:var(--forest);margin-bottom:10px;letter-spacing:.03em}
+.safe p{font-size:12.8px;line-height:1.9;color:#54695F}
+.safe .k{font-size:11px;letter-spacing:.16em;color:var(--green);display:block;margin-bottom:10px}
+.cert-foot{
+  margin-top:32px;display:flex;flex-wrap:wrap;gap:14px 40px;
+  padding-top:26px;border-top:1px solid var(--line);
+  font-size:12.5px;color:#7C8F86;line-height:1.9;
+}
+.cert-foot span b{color:var(--forest);font-weight:500}
+
+/* ===== 优势 ===== */
+.adv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:64px}
+.adv{
+  padding:30px 26px;border-radius:16px;background:#fff;border:1px solid var(--line);
+  transition:transform .4s,box-shadow .4s;
+}
+.adv:hover{transform:translateY(-4px);box-shadow:0 24px 50px -38px rgba(12,31,25,.55)}
+.adv .ico{
+  width:34px;height:34px;border-radius:9px;background:var(--mint);
+  display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+  font-family:var(--serif);font-size:15px;color:var(--green);font-weight:600;
+}
+.adv h4{font-size:15.5px;font-weight:600;margin-bottom:10px;color:var(--forest);letter-spacing:.03em}
+.adv p{font-size:13px;line-height:1.95;color:#66786F}
+
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.comp{padding:30px 30px 32px;border-radius:18px;border:1px solid var(--line)}
+.comp--good{background:linear-gradient(160deg,#0E3529,#17553F);color:#fff;border-color:transparent}
+.comp--bad{background:#fff}
+.comp .kicker{font-size:11px;letter-spacing:.2em;margin-bottom:12px;opacity:.7}
+.comp--good .kicker{color:#8FD6B6}
+.comp--bad .kicker{color:#A3968E}
+.comp h4{font-size:17px;font-weight:600;margin-bottom:8px;letter-spacing:.04em}
+.comp > p{font-size:13px;line-height:1.95;margin-bottom:22px}
+.comp--good > p{color:rgba(234,241,236,.72)}
+.comp--bad > p{color:#7A8C83}
+.comp ul{list-style:none;display:flex;flex-direction:column;gap:14px}
+.comp li{display:flex;gap:12px;font-size:13px;line-height:1.8}
+.comp li i{flex:none;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-style:normal;margin-top:4px}
+.comp--good li{color:rgba(255,255,255,.86)}
+.comp--good li i{background:rgba(255,255,255,.16);color:#9EE3C3}
+.comp--bad li{color:#62756C}
+.comp--bad li i{background:#F3EEEA;color:#B9A79A}
+.comp li b{display:block;font-weight:600;color:inherit}
+
+/* ===== 案例 ===== */
+.case-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:clamp(48px,6vw,76px)}
+.mini-case{
+  background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  transition:transform .4s,box-shadow .4s;
+}
+.mini-case:hover{transform:translateY(-5px);box-shadow:0 26px 50px -38px rgba(12,31,25,.5)}
+.mini-case figure{height:150px;overflow:hidden}
+.mini-case figure img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.mini-case:hover figure img{transform:scale(1.07)}
+.mini-case .mc{padding:18px 20px 20px}
+.mini-case h4{font-size:14.5px;font-weight:600;color:var(--forest);margin-bottom:8px;letter-spacing:.03em}
+.mini-case p{font-size:12.2px;line-height:1.85;color:#70827A}
+.mini-case .res{
+  margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);
+  font-size:11.8px;color:var(--green);letter-spacing:.02em;
+}
+
+.case-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.case-tab{
+  padding:10px 20px;border-radius:999px;border:1px solid var(--line);
+  font-size:13px;color:#4E6259;letter-spacing:.03em;transition:.3s;background:#fff;
+}
+.case-tab:hover{border-color:rgba(23,121,91,.4);color:var(--green)}
+.case-tab.on{background:var(--forest);color:#fff;border-color:var(--forest)}
+.case-panel{display:none}
+.case-panel.on{display:block;animation:fade .55s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.case-inner{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,4vw,54px);align-items:start}
+.case-media{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.case-media .shot{position:relative;border-radius:14px;overflow:hidden;height:clamp(300px,32vw,420px);background:var(--mint)}
+.case-media .shot img{width:100%;height:100%;object-fit:cover}
+.case-media .shot em{
+  position:absolute;left:0;right:0;bottom:0;font-style:normal;
+  padding:22px 14px 10px;font-size:11px;color:#fff;letter-spacing:.04em;
+  background:linear-gradient(transparent,rgba(8,30,24,.78));
+}
+.case-media.quad{grid-template-columns:1fr 1fr}
+.case-media.quad .shot{height:clamp(160px,16vw,205px)}
+.case-media.tri{grid-template-columns:1fr 1fr}
+.case-media.tri .shot{height:clamp(190px,19vw,240px)}
+.case-media.tri .shot:first-child{grid-column:span 2;height:clamp(220px,22vw,280px)}
+.case-body .loc{font-size:11.5px;letter-spacing:.16em;color:var(--green-2);margin-bottom:10px}
+.case-body h3{font-family:var(--serif);font-size:clamp(22px,2.4vw,29px);font-weight:600;line-height:1.45;margin-bottom:14px;color:var(--forest)}
+.case-body > p{font-size:13.8px;line-height:2;color:#5A6E66;margin-bottom:22px}
+.case-points{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:24px}
+.case-points li{display:flex;gap:12px;font-size:13px;line-height:1.9;color:#4E6259}
+.case-points li::before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:var(--green-2);margin-top:10px}
+.beforeafter{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:20px 22px;border-radius:14px;background:var(--mint)}
+.ba-item{flex:1;min-width:120px}
+.ba-item span{display:block;font-size:11px;letter-spacing:.14em;color:#7C8F86;margin-bottom:6px}
+.ba-item strong{font-family:var(--serif);font-size:clamp(20px,2.2vw,27px);font-weight:600;color:var(--forest);line-height:1.2}
+.ba-item strong small{font-size:.5em;font-family:var(--sans);font-weight:400;margin-left:1px;color:#7C8F86}
+.ba-item.hi strong{color:var(--green)}
+.ba-arrow{flex:none;color:var(--green-2);font-size:16px}
+
+/* ===== 服务范围 ===== */
+.scope-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.10);border-radius:18px;overflow:hidden}
+.scope{background:var(--forest);padding:32px 30px 34px;transition:background .4s}
+.scope:hover{background:#154536}
+.scope .n{font-size:11px;letter-spacing:.2em;color:#7FD3AC;margin-bottom:14px}
+.scope h4{font-size:16px;font-weight:600;color:#fff;margin-bottom:10px;letter-spacing:.04em}
+.scope p{font-size:13px;line-height:1.95;color:rgba(234,241,236,.66)}
+
+/* ===== 联系 ===== */
+.contact{position:relative;background:var(--forest);color:#fff;overflow:hidden}
+.contact::before{
+  content:"";position:absolute;width:560px;height:560px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.07);right:-160px;top:-200px;
+}
+.contact::after{
+  content:"";position:absolute;width:380px;height:380px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.05);right:-60px;top:-100px;
+}
+.contact-inner{position:relative;z-index:1;padding:clamp(70px,9vw,120px) 0}
+.contact h2{font-family:var(--serif);font-size:clamp(28px,3.6vw,44px);font-weight:600;line-height:1.4;margin-bottom:18px}
+.contact h2 em{font-style:normal;color:#9EE3C3}
+.contact .lead{color:rgba(234,241,236,.7);margin-bottom:44px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.12);border-radius:16px;overflow:hidden}
+.cc{background:var(--forest);padding:28px 26px}
+.cc span{display:block;font-size:11px;letter-spacing:.2em;color:#7FD3AC;margin-bottom:12px}
+.cc strong{font-family:var(--serif);font-size:clamp(18px,2vw,23px);font-weight:500;letter-spacing:.03em;line-height:1.5;display:block}
+.cc em{display:block;font-style:normal;font-size:12px;color:rgba(234,241,236,.5);margin-top:8px;line-height:1.8}
+.footer{
+  border-top:1px solid rgba(255,255,255,.1);padding:26px 0;
+  display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;
+  font-size:12px;color:rgba(234,241,236,.45);letter-spacing:.04em;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width:1080px){
+  .nav-links{display:none}
+  .nav-tel{display:none}
+  .nav-toggle{display:flex}
+  .nav.open .nav-links{
+    display:flex;position:absolute;left:0;right:0;top:70px;
+    flex-direction:column;align-items:flex-start;gap:0;
+    background:#FBFCFA;border-bottom:1px solid var(--line);padding:8px 28px 20px;
+    box-shadow:0 24px 40px -30px rgba(0,0,0,.5);
+  }
+  .nav.open .nav-links a{padding:13px 0;font-size:15px;width:100%;border-bottom:1px solid rgba(12,31,25,.05)}
+  .about-grid,.craft-grid,.case-inner,.biz-grid{grid-template-columns:1fr}
+  .craft-media{position:static}
+  .craft-media img{height:auto}
+  .stat-grid{grid-template-columns:repeat(3,1fr)}
+  .safe-grid,.adv-grid{grid-template-columns:repeat(2,1fr)}
+  .case-row{grid-template-columns:repeat(2,1fr)}
+  .scope-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .wrap,.nav-inner,.hero-inner{padding-left:20px;padding-right:20px}
+  .hero{min-height:88vh}
+  .hero-stats{grid-template-columns:repeat(2,1fr);gap:20px 0;padding-bottom:50px}
+  .hero-stats div:nth-child(2n){padding-right:0}
+  .hero-actions{margin-bottom:44px}
+  .btn{padding:12px 24px;font-size:13px}
+  .steps,.stat-grid,.safe-grid,.adv-grid,.scope-grid,.compare,.case-row,.case-media,.case-media.quad{grid-template-columns:1fr}
+  .case-media .shot,.case-media.quad .shot{height:240px}
+  .case-media.tri .shot,.case-media.tri .shot:first-child{grid-column:auto;height:230px}
+  .fact strong{font-size:17px}
+  .section{padding:56px 0}
+  .scroll-hint{display:none}
+  .craft-item{grid-template-columns:38px 1fr;gap:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 导航 ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Uj5VbeTBjoKCTAxRz4ncWpwInVf" alt="德耳斯 Deersi 标识"></span>
+      <span class="brand-txt">
+        <strong>德耳斯环境科技</strong>
+        <span>DEERSI · FUZHOU</span>
+      </span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">关于德耳斯</a>
+      <a href="#business">核心业务</a>
+      <a href="#service">服务流程</a>
+      <a href="#cert">权威认证</a>
+      <a href="#advantage">企业优势</a>
+      <a href="#cases">标杆案例</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <a class="nav-tel" href="tel:18850376965">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+      188 5037 6965
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="菜单"><span></span></button>
+  </div>
+</header>
+
+<!-- ===== 封面 ===== -->
+<section class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <div class="hero-tag"><i></i>近二十年室内环保行业积淀 · 全自营服务</div>
+    <h1>科技守护<em>健康环境</em></h1>
+    <p class="hero-sub">
+      室内空气检测治理 · 生活饮用水检测 · 标准化九道施工工序<br>
+      以 <b>CMA / CNAS</b> 权威检测数据，为地产、办公、医疗、教育与家庭空间，交付可追溯的健康空气。
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#cases">查看标杆案例 <span class="arrow">→</span></a>
+      <a class="btn btn-ghost" href="#contact">预约空气检测</a>
+    </div>
+    <div class="hero-stats">
+      <div><strong>近20<small>年</small></strong><span>行业积淀</span></div>
+      <div><strong>98.7<small>%</small></strong><span>24h 甲醛去除率</span></div>
+      <div><strong>9<small>道</small></strong><span>闭环施工工序</span></div>
+      <div><strong>100<small>%</small></strong><span>自营工人施工</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint">SCROLL</div>
+</section>
+
+<!-- ===== 01 关于 ===== -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <div class="eyebrow">01 / 公司简介</div>
+        <h2 class="h2">德耳斯 Deersi<br>让每一次呼吸，都有据可依</h2>
+        <p>
+          拥有近二十年室内环保行业积淀，集<b>研发、生产、销售与服务</b>于一体，
+          是国内最早投身室内空气污染治理的高科技环保企业之一。
+        </p>
+        <p>
+          我们坚持<b>全自营服务模式</b>——所有施工团队均为公司直聘自有工人，
+          从勘查、施工到复检验收执行统一标准，确保每一次交付的品质与责任归属清晰可查。
+        </p>
+        <div class="about-facts">
+          <div class="fact">
+            <span>成立时间 / EST.</span>
+            <strong>2021.12.21</strong>
+            <em>正式扎根福州，开启区域服务新篇章</em>
+          </div>
+          <div class="fact">
+            <span>核心驻地 / LOCATION</span>
+            <strong>福州 · 鼓楼</strong>
+            <em>华润万象城，坐拥核心商圈，服务辐射全城</em>
+          </div>
+        </div>
+        <p class="quote">使命：科技守护健康 &nbsp;·&nbsp; 愿景：成为福州地区室内环境健康服务领域的领导者与标杆</p>
+      </div>
+      <div class="about-media reveal">
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FcbTbB5dzooeCJxdS3oc88B7nSg" alt="福州华润万象城">
+        <div class="tagpill"><i></i>福州市鼓楼区 · 华润万象城</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 02 核心业务 ===== -->
+<section class="section section--alt" id="business">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div>
+        <div class="eyebrow">02 / 核心业务</div>
+        <h2 class="h2">空气与水质，两条主线<br>守护人居环境的每一个指标</h2>
+      </div>
+      <p class="lead" style="max-width:400px">从精准 CMA 检测到科学治理，从家庭饮水到公共场所水质，提供源头把控到长效维护的一体化环保解决方案。</p>
+    </div>
+
+    <div class="biz-grid">
+      <article class="biz-card reveal">
+        <figure>
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EBNPblLjuoR70OxayLHcnOdAnEd" alt="室内空气检测与治理">
+          <figcaption>室内空气检测与治理</figcaption>
+        </figure>
+        <div class="biz-body">
+          <p>从精准 CMA 检测到科学治理的全流程服务，针对新居、办公室、学校、酒店等场所，高效解决甲醛、苯系物、TVOC 等有害气体污染，还原健康呼吸环境。</p>
+          <div class="chips">
+            <span class="chip">甲醛</span><span class="chip">苯系物</span><span class="chip">TVOC</span><span class="chip">异味治理</span><span class="chip">长效抑菌</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="biz-card reveal">
+        <figure>
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FvBbbJSe0oadXNxF7YZcNmirnAe" alt="生活饮用水检测">
+          <figcaption>生活饮用水检测</figcaption>
+        </figure>
+        <div class="biz-body">
+          <p>严格依据最新国家标准，对家庭饮用水的感官性状、化学指标、微生物指标等进行全方位科学分析，层层把关水质安全，为您和家人的饮水健康保驾护航。</p>
+          <div class="chips">
+            <span class="chip">感官性状</span><span class="chip">化学指标</span><span class="chip">微生物指标</span><span class="chip">pH / 余氯</span><span class="chip">尿素</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="biz-note reveal">
+      专业资质认证 · 标准化检测流程 · 数据精准可靠 · 科学治理方案，全方位保障人居环境安全。
+    </div>
+  </div>
+</section>
+
+<!-- ===== 03 服务流程 ===== -->
+<section class="section" id="service">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div>
+        <div class="eyebrow">03 / 服务流程</div>
+        <h2 class="h2">六步闭环<br>从需求对接到售后质保</h2>
+      </div>
+      <p class="lead" style="max-width:400px">严谨的六步服务流程，确保为每一位客户提供高质量、可追溯、标准化的专业环境治理服务。</p>
+    </div>
+
+    <div class="steps reveal">
+      <div class="step">
+        <div class="num">01</div>
+        <h3>初步咨询与预约</h3>
+        <p>深入沟通了解客户核心需求，记录空间细节与治理诉求，高效协调时间，完成上门服务的精准预约。</p>
+      </div>
+      <div class="step">
+        <div class="num">02</div>
+        <h3>现场勘查与诊断</h3>
+        <p>专业工程师携带精密仪器上门，全面检测空气质量指标，结合现场环境精准定位污染源与隐患点。</p>
+      </div>
+      <div class="step">
+        <div class="num">03</div>
+        <h3>定制化方案设计</h3>
+        <p>基于勘查数据与现场情况，量身打造针对性的环境治理方案，明确施工工艺、材料选择及预期治理效果。</p>
+      </div>
+      <div class="step">
+        <div class="num">04</div>
+        <h3>专业施工与治理</h3>
+        <p>严格按照既定方案规范施工，采用环保材料与精细化喷涂工艺，全程标准化操作，确保治理过程安全高效。</p>
+      </div>
+      <div class="step">
+        <div class="num">05</div>
+        <h3>竣工验收与复检</h3>
+        <p>治理完成后再次进行全方位空气质量检测，生成详细验收报告，确保各项指标均达到国家标准。</p>
+      </div>
+      <div class="step">
+        <div class="num">06</div>
+        <h3>售后服务与质保</h3>
+        <p>提供完善的长期质保承诺，定期售后回访与效果跟踪，及时响应客户需求，解决后续问题。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 九道工序 ===== -->
+<section class="section section--dark" id="craft">
+  <div class="wrap">
+    <div class="head-row reveal" style="margin-bottom:44px">
+      <div>
+        <div class="eyebrow">施工标准 / 9 道闭环工序</div>
+        <h2 class="h2">从检测到源头治理<br>再到全屋净化与复检验收</h2>
+      </div>
+      <p class="lead" style="max-width:390px">整套施工共涵盖 9 道闭环工序，全链路覆盖、环环相扣，缺一不可。适用于售楼处、住宅、商业空间、办公展厅等所有室内场景。</p>
+    </div>
+
+    <div class="craft-grid">
+      <div class="craft-media reveal">
+        <a href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EhynbKE8oopUUcxQFI8cGrwdnqb" target="_blank" rel="noopener">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/EhynbKE8oopUUcxQFI8cGrwdnqb" alt="德耳斯标准化施工流程图">
+        </a>
+        <div class="cap">标准化施工流程图 / 9 道闭环工序，从初始检测到复检验收</div>
+      </div>
+
+      <div class="craft-list reveal">
+        <div class="craft-item"><div class="idx">01</div><div><h4>初始检测</h4><p>检测所需治理区域、不同密闭空间的甲醛浓度，感受不同空间的气味差异。</p></div></div>
+        <div class="craft-item"><div class="idx">02</div><div><h4>污染排查</h4><p>针对不同空间呈现的甲醛浓度及气味大小，排查重点甲醛及味道释放源。</p></div></div>
+        <div class="craft-item"><div class="idx">03</div><div><h4>防尘保护</h4><p>贵重物品、精密仪器、家用电器、厨房用品做好遮挡，减少开窗灰尘洒落。</p></div></div>
+        <div class="craft-item"><div class="idx">04</div><div><h4>家具移位</h4><p>挪动可移动家具、拆卸抽屉，更充分喷涂到家具的内外表面。</p></div></div>
+        <div class="craft-item"><div class="idx">05</div><div><h4>异味治理</h4><p>针对不同材质家具进行针对性治理，去除装修异味。</p></div></div>
+        <div class="craft-item"><div class="idx">06</div><div><h4>甲醛治理</h4><p>找准源头重点治理，去除游离态及吸附态甲醛，阻止游离甲醛再生。</p></div></div>
+        <div class="craft-item"><div class="idx">07</div><div><h4>全屋净化</h4><p>360° 全面净化空间，对所有家具及墙体外表雾化喷涂，全面防护、持续分解。</p></div></div>
+        <div class="craft-item"><div class="idx">08</div><div><h4>施工结束</h4><p>家具归位、柜门打开、开窗通风，叮嘱客户注意事项，整理物品离开现场。</p></div></div>
+        <div class="craft-item"><div class="idx">09</div><div><h4>复检验收</h4><p>通风干燥 7–10 天即可上门复测，验收评估结果达国家标准。</p></div></div>
+        <div class="craft-note">
+          在地产营销中心项目中，我们坚持 100% 严格执行此套标准化作业流程——全程保护高端软装、艺术装置与精密设备，实现治理与保护的统一。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 04 权威认证 ===== -->
+<section class="section" id="cert">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div>
+        <div class="eyebrow">04 / 权威认证</div>
+        <h2 class="h2">核心药剂除醛净化性能<br>第三方检测实测数据</h2>
+      </div>
+      <p class="lead" style="max-width:400px">由具备 CMA / CNAS 双重资质的第三方环境检测实验室出具，以德耳斯专用甲醛分解净化液为唯一检测样本，在 1m³ 恒温恒湿密闭试验舱中模拟重度污染环境测试。</p>
+    </div>
+
+    <div class="stat-grid reveal">
+      <div class="stat">
+        <div class="val"><span class="count" data-count="98.7" data-dec="1">0</span><small>%</small></div>
+        <div class="lb">24h 甲醛去除率</div>
+        <div class="std">国标限值 ≥90%</div>
+      </div>
+      <div class="stat">
+        <div class="val"><span class="count" data-count="96.2" data-dec="1">0</span><small>%</small></div>
+        <div class="lb">72h 持续分解率</div>
+        <div class="std">国标限值 ≥85%</div>
+      </div>
+      <div class="stat">
+        <div class="val"><span class="count" data-count="97.1" data-dec="1">0</span><small>%</small></div>
+        <div class="lb">TVOC 综合去除率</div>
+        <div class="std">国标限值 ≥88%</div>
+      </div>
+      <div class="stat">
+        <div class="val"><span class="count" data-count="95.5" data-dec="1">0</span><small>%</small></div>
+        <div class="lb">苯系物去除率</div>
+        <div class="std">国标限值 ≥85%</div>
+      </div>
+      <div class="stat">
+        <div class="val" style="font-size:clamp(22px,2.4vw,30px)">未检出</div>
+        <div class="lb">臭氧释放量</div>
+        <div class="std">国标限值 ≤0.05ppm</div>
+      </div>
+    </div>
+
+    <div class="safe-grid reveal">
+      <div class="safe">
+        <span class="k">GB/T 21603</span>
+        <h4>急性经口毒性 · 实际无毒级</h4>
+        <p>药剂无任何中毒、致死风险，安全等级达到食品接触级标准。</p>
+      </div>
+      <div class="safe">
+        <span class="k">GB/T 16886.10</span>
+        <h4>皮肤刺激 · 无刺激 / 无致敏</h4>
+        <p>多次皮肤涂抹测试无红斑、无水肿，对敏感肌人群同样友好。</p>
+      </div>
+      <div class="safe">
+        <span class="k">重金属检测</span>
+        <h4>铅 · 镉 · 汞 · 砷 均未检出</h4>
+        <p>从源头杜绝重金属污染，适配儿童活动区、母婴房等敏感场景。</p>
+      </div>
+      <div class="safe">
+        <span class="k">母婴安全级</span>
+        <h4>即治理 · 即入驻</h4>
+        <p>全项指标优于国标，治理后无需长期封闭，营销中心可快速恢复接待。</p>
+      </div>
+    </div>
+
+    <div class="cert-foot reveal">
+      <span><b>检测机构</b>　具备 CMA / CNAS 双重资质的省级微生物安全检测中心</span>
+      <span><b>执行标准</b>　GB/T 35239-2017 · QB/T 5642-2021</span>
+      <span><b>核心结论</b>　从源头催化分解游离甲醛，从根本上杜绝反弹</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 05 企业优势 ===== -->
+<section class="section section--alt" id="advantage">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div>
+        <div class="eyebrow">05 / 企业优势</div>
+        <h2 class="h2">资质、技术与售后<br>构建可验证的竞争优势</h2>
+      </div>
+      <p class="lead" style="max-width:400px">不依赖外包与派单，用自有团队、自主技术与权威报告，把服务质量做成可追溯的确定性。</p>
+    </div>
+
+    <div class="adv-grid">
+      <div class="adv reveal">
+        <div class="ico">资</div>
+        <h4>权威资质认证</h4>
+        <p>具备国家室内环境污染净化治理资质，可提供具有法律效力的 CMA 计量检测报告，为服务质量提供权威背书。</p>
+      </div>
+      <div class="adv reveal">
+        <div class="ico">技</div>
+        <h4>核心技术壁垒</h4>
+        <p>拥有完全自主知识产权，治理药剂经专业机构检测达到「实际无毒」等级，实现母婴级安全防护标准。</p>
+      </div>
+      <div class="adv reveal">
+        <div class="ico">人</div>
+        <h4>团队与售后承诺</h4>
+        <p>经验丰富的持证工程师团队提供标准化施工；承诺数年长效质保，并配备定期回访机制。</p>
+      </div>
+      <div class="adv reveal">
+        <div class="ico">营</div>
+        <h4>全自营服务体系</h4>
+        <p>施工人员均为公司直聘自有工人，经统一严格培训考核，杜绝派单模式的服务质量与责任归属问题。</p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div class="comp comp--good reveal">
+        <div class="kicker">DEERSI 模式</div>
+        <h4>全自营模式：自有工人，全职管理</h4>
+        <p>摒弃外包，坚持全公司直聘。从招聘、培训到上岗考核，全流程严格把控，确保每一位服务人员都符合专业标准。</p>
+        <ul>
+          <li><i>✓</i><span><b>统一培训考核</b>系统化专业培训，持证上岗，服务技能标准化、规范化。</span></li>
+          <li><i>✓</i><span><b>责任明确有保障</b>施工质量归属公司，拒绝推诿扯皮，售后响应快，问题解决彻底。</span></li>
+        </ul>
+      </div>
+      <div class="comp comp--bad reveal">
+        <div class="kicker">市面常见</div>
+        <h4>派单模式：临时拼凑，外包游击队</h4>
+        <p>平台仅作为中介，施工人员来源复杂，缺乏统一管理和约束。服务质量完全依赖个人，无标准化流程。</p>
+        <ul>
+          <li><i>!</i><span><b>服务水平参差</b>人员无统一培训，技能良莠不齐，服务效果无法预判。</span></li>
+          <li><i>!</i><span><b>售后推诿隐患大</b>平台与施工方权责不清，出现质量或安全问题时互相推卸。</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 06 标杆案例 ===== -->
+<section class="section" id="cases">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div>
+        <div class="eyebrow">06 / 标杆案例</div>
+        <h2 class="h2">以实景与实测数据<br>见证专业服务的品质</h2>
+      </div>
+      <p class="lead" style="max-width:400px">深度服务金融机构、新能源汽车展厅、政务传媒中心、制造企业与高端地产，覆盖超高层级与超高要求的复合场景。</p>
+    </div>
+
+    <!-- 综合案例 -->
+    <div class="case-row">
+      <article class="mini-case reveal">
+        <figure><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/S3SXbkmG3oFr4Vxf3sAcnheBnlb" alt="建设银行"></figure>
+        <div class="mc">
+          <h4>中国建设银行</h4>
+          <p>国有大型金融机构营业网点 + 内部综合办公大楼，错峰施工、药剂安全、合规达标。</p>
+          <div class="res">全区域远优于国标 · 签订年度维护协议</div>
+        </div>
+      </article>
+      <article class="mini-case reveal">
+        <figure><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YbWBbek2toi59DxilYJcNPKRnud" alt="小米汽车"></figure>
+        <div class="mc">
+          <h4>小米汽车</h4>
+          <p>新能源汽车品牌城市展厅、客户交付体验中心，按期开业、母婴级安全、全面达标。</p>
+          <div class="res">治理后甲醛均值 0.03mg/m³ · 长期复检合作</div>
+        </div>
+      </article>
+      <article class="mini-case reveal">
+        <figure><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Bz1obwD8XobXNkxWf3Oce4vsnYe" alt="东南舆情中心"></figure>
+        <div class="mc">
+          <h4>东南舆情中心</h4>
+          <p>政务传媒舆情办公中心，7×24 小时高频使用，短时停工、设备安全、政务标准。</p>
+          <div class="res">各项指标优于国标 · 快速恢复办公</div>
+        </div>
+      </article>
+      <article class="mini-case reveal">
+        <figure><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WjhBbCkELonnJjxJSHmc7g9OnRg" alt="本特勒汽车"></figure>
+        <div class="mc">
+          <h4>本特勒汽车</h4>
+          <p>汽车零部件制造企业新建综合办公楼 & 研发中心，快速治理、实验室安全、全域达标。</p>
+          <div class="res">全部区域指标优于国标 · 按期投入使用</div>
+        </div>
+      </article>
+    </div>
+
+    <!-- 深度案例 -->
+    <div class="case-tabs" id="caseTabs">
+      <button class="case-tab on" data-case="0">左海 · 滨江鸣翠</button>
+      <button class="case-tab" data-case="1">榕发锦樾</button>
+      <button class="case-tab" data-case="2">台江医院医疗整形科</button>
+      <button class="case-tab" data-case="3">东山金銮湾君澜度假酒店</button>
+      <button class="case-tab" data-case="4">美丽名媛美容养生会所</button>
+      <button class="case-tab" data-case="5">左海 · 鎏金和盈</button>
+    </div>
+
+    <!-- 案例 1 -->
+    <div class="case-panel on" data-panel="0">
+      <div class="case-inner">
+        <div class="case-media">
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/De0kbZJzsotbCwxWZCact4BDnof" alt="滨江鸣翠 现场施工"><em>营销中心前厅 · 靶向治理作业</em></div>
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/B3vZbf9IYoYN8qx8l1yc36nZnVd" alt="滨江鸣翠 施工实拍"><em>品牌展厅 · 精细化喷涂</em></div>
+        </div>
+        <div class="case-body">
+          <div class="loc">福州仓山 · 闽江一线高端改善住宅营销中心</div>
+          <h3>左海 · 滨江鸣翠</h3>
+          <p>前厅艺术雕塑区、品牌展厅、洽谈区与样板间多区联动，大面积木饰面、艺术涂料与皮革软装。营销中心需全天候接待，要求治理高效、气味极低、次日即可正常营业。</p>
+          <ul class="case-points">
+            <li>专业分光光度检测仪全域初检，精准标记高浓度污染点位</li>
+            <li>全空间家具移位与遮蔽防护，对木饰面、柜体源头靶向喷涂</li>
+            <li>严格执行 9 步施工流程，全程保护高端软装与艺术装置</li>
+          </ul>
+          <div class="beforeafter">
+            <div class="ba-item"><span>治理前 · 甲醛均值</span><strong>0.18<small>mg/m³</small></strong></div>
+            <div class="ba-arrow">→</div>
+            <div class="ba-item hi"><span>治理后 · CMA 复测</span><strong>0.03<small>mg/m³</small></strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 案例 2 -->
+    <div class="case-panel" data-panel="1">
+      <div class="case-inner">
+        <div class="case-media">
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JmlobB5kfoZZHqxUk2OchFKMnuh" alt="榕发锦樾 下沉园林"><em>下沉式园林景观 · 营销中心</em></div>
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/J6MtbdgyDobbOYxIXc6ceDqZnPb" alt="榕发锦樾 建筑外景"><em>多层级展示中心 · 建筑外景</em></div>
+        </div>
+        <div class="case-body">
+          <div class="loc">福州市区核心地段 · 高端改善洋房楼盘</div>
+          <h3>榕发锦樾</h3>
+          <p>下沉式园林搭配多层级展示营销中心，涵盖多层室内展厅、景观洽谈区与架空层样板间。核心挑战在于下沉式密闭区域通风条件差、污染物易堆积。</p>
+          <ul class="case-points">
+            <li>针对密闭下沉空间专项增加强化净化工序</li>
+            <li>对柜体、墙面、软装等不同污染源分层分区精准治理</li>
+            <li>签订长期服务协议，提供季度空气复检与维护</li>
+          </ul>
+          <div class="beforeafter">
+            <div class="ba-item"><span>验收结果</span><strong style="font-size:20px">甲醛 / TVOC / 苯系物 全达标</strong></div>
+            <div class="ba-arrow">·</div>
+            <div class="ba-item hi"><span>运维机制</span><strong style="font-size:20px">季度复检 · 全年稳定</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 案例 3 -->
+    <div class="case-panel" data-panel="2">
+      <div class="case-inner">
+        <div class="case-media">
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VqSGbPiHWonEvcx5OricJBmvnvb" alt="医院医美科 施工"><em>医疗美容科 · 分区域专项治理</em></div>
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CUasbbosOoHzUfxKz1icXP47nZg" alt="医院导诊区"><em>医院导诊区域 · 治理后实景</em></div>
+        </div>
+        <div class="case-body">
+          <div class="loc">福州台江 · 二级综合医院正规医美科室</div>
+          <h3>台江医院医疗整形科</h3>
+          <p>依托二级综合性医院建立的正规医美科室，配备医院级无菌手术室与独立私密诊室，对洁净度、无菌等级与隐私保护均有严苛要求。</p>
+          <ul class="case-points">
+            <li>分区域、分时段精细化专项治理，覆盖无死角</li>
+            <li>全线采用母婴级安全环保药剂，零刺激、零危害</li>
+            <li>纳米光触媒在墙面与设备表面形成长效抗菌净化膜</li>
+          </ul>
+          <div class="beforeafter">
+            <div class="ba-item"><span>验收结果</span><strong style="font-size:20px">远低于国标限值</strong></div>
+            <div class="ba-arrow">·</div>
+            <div class="ba-item hi"><span>运营影响</span><strong style="font-size:20px">不影响正常接诊</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 案例 4 -->
+    <div class="case-panel" data-panel="3">
+      <div class="case-inner">
+        <div class="case-media quad">
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/HCl1b4tOzo2TTmxOsSncdyRnnZc" alt="酒店客房治理"><em>客房 · 精细化靶向治理</em></div>
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JR8MbWHDhoBmuBx06gJcK96bnkc" alt="酒店客房"><em>客房 · 家具遮蔽与无损保护</em></div>
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/U9EkbXQurodymGxfUHwcVn1Jnkf" alt="酒店客房检测"><em>密闭空间采样 · 数据化诊断</em></div>
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WrVFbhq4qofk4jxZcdMcSetenwe" alt="酒店外观"><em>东山金銮湾君澜度假酒店</em></div>
+        </div>
+        <div class="case-body">
+          <div class="loc">福建东山 · 五星标准滨海度假综合体</div>
+          <h3>东山金銮湾君澜度假酒店</h3>
+          <p>总建筑面积近 2 万㎡，224 间套客房。全屋大面积原木护墙板与定制软装叠加，高温高湿环境加速甲醛与 TVOC 释放，开业工期极度紧张。</p>
+          <ul class="case-points">
+            <li>客房家具精细化喷涂，生物酶药剂渗透释放源头</li>
+            <li>落地窗、大理石台面、皮质软装全覆盖防尘膜</li>
+            <li>亲子区域采用食品级无毒药剂，分时段错峰施工</li>
+          </ul>
+          <div class="beforeafter">
+            <div class="ba-item"><span>治理前 · 甲醛均值</span><strong>0.17<small>mg/m³</small></strong></div>
+            <div class="ba-arrow">→</div>
+            <div class="ba-item hi"><span>验收后 · 甲醛均值</span><strong>0.02<small>mg/m³</small></strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 案例 5 -->
+    <div class="case-panel" data-panel="4">
+      <div class="case-inner">
+        <div class="case-media">
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PtcabK1pcoGZXVxwcxGcOsZjnsc" alt="会所外景"><em>会所建筑外景 · 高端奢华定位</em></div>
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/H4i6bge5EozRJWx1OKAcWkUsn1d" alt="会所内部治理"><em>夜间错峰 · 三组技师同步作业</em></div>
+        </div>
+        <div class="case-body">
+          <div class="loc">福州 · 高端美容养生会所</div>
+          <h3>美丽名媛美容养生会所</h3>
+          <p>大量定制实木家具、高端布艺软装与复杂复合建材形成复合叠加污染，吊顶与柜体缝隙存在隐蔽治理死角，对空气质量提出「母婴级安全」标准。</p>
+          <ul class="case-points">
+            <li>美容仪器、装饰品全覆盖遮蔽，确保设施零损伤</li>
+            <li>闭店夜间错峰施工，最大化压缩工期不影响营业</li>
+            <li>德国进口低压雾化设备，对隐蔽死角精准喷涂</li>
+          </ul>
+          <div class="beforeafter">
+            <div class="ba-item"><span>治理前 · 甲醛均值</span><strong>0.15<small>mg/m³</small></strong></div>
+            <div class="ba-arrow">→</div>
+            <div class="ba-item hi"><span>治理后 · CMA 检测</span><strong>0.02<small>mg/m³</small></strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 案例 6 -->
+    <div class="case-panel" data-panel="5">
+      <div class="case-inner">
+        <div class="case-media tri">
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NQMeb8UUNox29Lxa2v3c7nOUnsc" alt="鎏金和盈 营销中心沙盘区"><em>营销中心 · 区位沙盘与 LED 大屏</em></div>
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/QKTKbSABao8fXAxmTwpceBY4nbf" alt="鎏金和盈 大屏底部靶向治理"><em>夜间错峰 · 大屏与展台缝隙靶向治理</em></div>
+          <div class="shot"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZfNjb7zm3oog0qxQcrZco72enug" alt="鎏金和盈 洽谈区治理"><em>洽谈区 · 软装与柜体精细喷涂</em></div>
+        </div>
+        <div class="case-body">
+          <div class="loc">福州晋安 · 北二环内 · 晋安河北岸</div>
+          <h3>左海 · 鎏金和盈</h3>
+          <p>市属国企左海控股打造的纯改善大平层项目（备案名：鎏金和盈公馆），规划 11 栋 22–31 层住宅、525 户，主力建面约 175–350㎡。营销中心以大尺度区位 LED 屏与实景沙盘为核心展陈，白天全时段接待客户。</p>
+          <ul class="case-points">
+            <li>LED 大屏、沙盘模型与艺术陈设全程遮蔽防护，药剂零接触</li>
+            <li>闭店后夜间错峰作业，多组技师同步施工，压缩工期不影响接待</li>
+            <li>针对硬包、木饰面、地毯等污染源分层靶向喷涂，光触媒成膜长效净化</li>
+          </ul>
+          <div class="beforeafter">
+            <div class="ba-item"><span>治理前 · 甲醛均值</span><strong>0.16<small>mg/m³</small></strong></div>
+            <div class="ba-arrow">→</div>
+            <div class="ba-item hi"><span>治理后 · CMA 复测</span><strong>0.03<small>mg/m³</small></strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 07 合作共赢 ===== -->
+<section class="section section--dark" id="scope">
+  <div class="wrap">
+    <div class="head-row reveal">
+      <div>
+        <div class="eyebrow">07 / 合作共赢</div>
+        <h2 class="h2">服务范围<br>覆盖多元空间与场景</h2>
+      </div>
+      <p class="lead" style="max-width:400px">开放多元的合作模式，覆盖广泛的服务地域范围，提供高效对接渠道与完善的商务支持。</p>
+    </div>
+
+    <div class="scope-grid reveal">
+      <div class="scope"><div class="n">01</div><h4>地产项目服务</h4><p>专注营销中心、样板间及精装交付房的室内环境治理，打造高品质展示空间与宜居环境。</p></div>
+      <div class="scope"><div class="n">02</div><h4>办公空间治理</h4><p>为写字楼、办公室、银行及各类金融机构提供专业除醛与空气净化方案，保障办公健康。</p></div>
+      <div class="scope"><div class="n">03</div><h4>教育机构呵护</h4><p>针对学校、幼儿园及培训机构，严格把控治理标准，为孩子创造安全、纯净的学习成长环境。</p></div>
+      <div class="scope"><div class="n">04</div><h4>医疗场所净化</h4><p>为医院、诊所等医疗场所提供专业空气治理服务，满足医疗级洁净要求，守护医患健康。</p></div>
+      <div class="scope"><div class="n">05</div><h4>家庭健康安居</h4><p>提供新居整体除醛、母婴房专项净化等服务，为家庭构筑全方位的室内空气安全防线。</p></div>
+      <div class="scope"><div class="n">06</div><h4>专业水质检测</h4><p>承接家庭与企业饮用水质检测服务，科学分析水质成分，出具专业报告，保障用水安全。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 联系 ===== -->
+<section class="contact" id="contact">
+  <div class="wrap contact-inner">
+    <div class="eyebrow" style="color:#8FD6B6">联系我们 / CONTACT</div>
+    <h2>让空间先达标<br>再交给<em>客户</em></h2>
+    <p class="lead">上门检测、方案报价、项目对接——一个电话，工程师到现场。</p>
+
+    <div class="contact-grid">
+      <div class="cc">
+        <span>服务热线</span>
+        <strong>188 5037 6965<br>176 8922 6370</strong>
+        <em>工作日 9:00–21:00 · 项目对接优先</em>
+      </div>
+      <div class="cc">
+        <span>公司地址</span>
+        <strong>福州市鼓楼区<br>华润万象城</strong>
+        <em>核心商圈 · 服务辐射全城</em>
+      </div>
+      <div class="cc">
+        <span>资质与服务</span>
+        <strong>CMA 检测报告<br>全自营标准化施工</strong>
+        <em>国家室内环境污染净化治理资质</em>
+      </div>
+    </div>
+
+    <div class="footer">
+      <span>© 福州德耳斯环境科技有限公司 · Deersi</span>
+      <span>科技守护健康环境 · 室内空气治理 / 水质检测</span>
+    </div>
+  </div>
+</section>
+
+<script>
+/* ===== 导航：滚动阴影 / 移动端展开 / 当前区块高亮 ===== */
+(function(){
+  var nav = document.getElementById('nav');
+  var toggle = document.getElementById('navToggle');
+  var links = Array.prototype.slice.call(document.querySelectorAll('#navLinks a'));
+
+  window.addEventListener('scroll', function(){
+    nav.classList.toggle('scrolled', window.scrollY > 20);
+  }, {passive:true});
+
+  toggle.addEventListener('click', function(){
+    nav.classList.toggle('open');
+  });
+  links.forEach(function(a){
+    a.addEventListener('click', function(){ nav.classList.remove('open'); });
+  });
+
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        links.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ io.observe(s); });
+})();
+
+/* ===== 滚动出现 ===== */
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){
+    els.forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var ob = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('in');
+        ob.unobserve(e.target);
+      }
+    });
+  }, {threshold:0.12, rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el, i){
+    el.style.transitionDelay = (i % 4) * 70 + 'ms';
+    ob.observe(el);
+  });
+})();
+
+/* ===== 数字滚动 ===== */
+(function(){
+  var nums = document.querySelectorAll('.count');
+  function run(el){
+    var target = parseFloat(el.dataset.count);
+    var dec = parseInt(el.dataset.dec || '0', 10);
+    var dur = 1400, start = null;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = (target * eased).toFixed(dec);
+      if(p < 1) requestAnimationFrame(step);
+      else el.textContent = target.toFixed(dec);
+    }
+    requestAnimationFrame(step);
+  }
+  if(!('IntersectionObserver' in window)){
+    nums.forEach(run); return;
+  }
+  var ob = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ run(e.target); ob.unobserve(e.target); }
+    });
+  }, {threshold:0.5});
+  nums.forEach(function(n){ ob.observe(n); });
+})();
+
+/* ===== 案例切换 ===== */
+(function(){
+  var tabs = document.querySelectorAll('.case-tab');
+  var panels = document.querySelectorAll('.case-panel');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      var i = parseInt(tab.dataset.case, 10);
+      tabs.forEach(function(t){ t.classList.remove('on'); });
+      tab.classList.add('on');
+      panels.forEach(function(p){
+        p.classList.toggle('on', parseInt(p.dataset.panel, 10) === i);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
+
