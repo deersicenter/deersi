@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -19,13 +19,32 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch site
+      - name: Ensure index.html
         run: |
-          curl -fsSL "https://aka.doubaocdn.com/s/T8cjn6Pkge" -o index.html
+          if [ ! -s index.html ]; then
+            curl -fsSL "https://aka.doubaocdn.com/s/T8cjn6Pkge" -o index.html
+          fi
           ls -l index.html
+      - name: Commit index.html
+        run: |
+          if ! git diff --quiet -- index.html 2>/dev/null || [ -n "$(git status --porcelain index.html)" ]; then
+            git config user.name "deersi-bot"
+            git config user.email "deersi-bot@users.noreply.github.com"
+            git add index.html
+            git commit -m "update site [skip ci]"
+            git push
+          else
+            echo "index.html already committed"
+          fi
+      - name: Create Pages site
+        run: |
+          curl -sS -o /tmp/pages.json -w "%{http_code}\n" -X POST \
+            -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/${{ github.repository }}/pages \
+            -d '{"build_type":"workflow"}' || true
+          cat /tmp/pages.json || true
       - uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
